@@ -12,7 +12,6 @@ the Xbox kernel, the NV2A GPU and the APU audio hardware.
 ![Switch](https://img.shields.io/badge/Nintendo%20Switch-homebrew-E60012?logo=nintendoswitch&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-arm64%20%28beta%29-3DDC84?logo=android&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-x86__64-FCC624?logo=linux&logoColor=black)
-![PS Vita](https://img.shields.io/badge/PS%20Vita-planned-lightgrey?logo=playstation&logoColor=white)
 ![Vulkan](https://img.shields.io/badge/Vulkan-1.3-AC162C?logo=vulkan&logoColor=white)
 ![OpenGL](https://img.shields.io/badge/OpenGL-renderer-5586A4?logo=opengl&logoColor=white)
 ![Version](https://img.shields.io/badge/version-0.5.10-blue)
@@ -35,7 +34,6 @@ the Xbox kernel, the NV2A GPU and the APU audio hardware.
 | Linux x86_64 | Working: boot, movies, profile, Main Menu, Quick Race and Career, with audio | this branch |
 | Nintendo Switch | Working on hardware: boot, movies, profile, Main Menu, races | this branch |
 | Android arm64 | **Beta.** Builds with the NDK and runs on a phone: ISO install, rendering and touch controls work. Performance is not measured yet | [`android/`](android/README.md) |
-| PS Vita | **Plan only.** No code, nothing evaluated beyond a first look | none |
 
 ## Features
 
@@ -141,8 +139,7 @@ VULKAN=1 JOBS=6 NFSU2_GEN_DIR=/path/to/gen switch/build.sh
 <summary><b>2c. Android</b> (beta: NDK, SDL2, OpenGL ES 3 or Vulkan)</summary>
 
 > **Beta.** The port builds and runs on a phone (checked on one device). Frame rate has not
-> been measured and other devices are untested. **PS Vita is only a plan**: there is no Vita
-> code in this repository.
+> been measured and other devices are untested.
 
 ```sh
 android/tools/fetch_deps.sh
