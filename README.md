@@ -1,3 +1,6 @@
+> [!NOTE]
+> **Archived project.** Active development has ended. This repository is preserved as a historical snapshot; no updates or support are currently planned.
+
 <div align="center">
 
 <img src="https://cdn2.steamgriddb.com/logo/4b29fa4efe4fb7bc667c7b301b74d52d.png" alt="Need for Speed: Underground 2" width="520">
