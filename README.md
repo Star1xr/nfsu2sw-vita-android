@@ -14,7 +14,6 @@ the Xbox kernel, the NV2A GPU and the APU audio hardware.
 ![Linux](https://img.shields.io/badge/Linux-x86__64-FCC624?logo=linux&logoColor=black)
 ![Vulkan](https://img.shields.io/badge/Vulkan-1.3-AC162C?logo=vulkan&logoColor=white)
 ![OpenGL](https://img.shields.io/badge/OpenGL-renderer-5586A4?logo=opengl&logoColor=white)
-![PS Vita](https://img.shields.io/badge/PS%20Vita-planned-lightgrey?logo=playstation&logoColor=white)
 ![Version](https://img.shields.io/badge/version-0.5-blue)
 
 [Features](#features) · [Playing on Switch](#playing-on-switch) · [Building](#building) · [Configuration](#configuration) · [Status](#status)
@@ -35,7 +34,6 @@ the Xbox kernel, the NV2A GPU and the APU audio hardware.
 | Linux x86_64 | Working: boot, movies, profile, Main Menu, Quick Race and Career, with audio | this branch |
 | Nintendo Switch | Working on hardware: boot, movies, profile, Main Menu, races | this branch |
 | Android arm64 | **Beta.** Builds with the NDK and runs on a phone: ISO install, rendering and touch controls work. Performance is not measured yet | [`android-port`](../../tree/android-port) branch |
-| PS Vita | **Plan only.** No code, nothing evaluated beyond a first look | none |
 
 ## Features
 
@@ -113,8 +111,6 @@ installer that unpacks the game ISO on the phone, then deletes the ISO. It is
 **beta**: it builds with the NDK and runs on a phone (checked on one device). Frame rate has
 not been measured and other devices are untested. See its README for the details and known risks.
 
-**PS Vita is only a plan.** There is no Vita code. The hardware is a hard fit (ARMv7 at about
-444 MHz, 512 MB of RAM, GXM instead of OpenGL ES), so nothing is promised.
 
 ### Project layout
 
